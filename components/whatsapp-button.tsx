@@ -8,7 +8,7 @@ export function WhatsAppButton({ label, variant = "primary" }: {
   return (
     <a className={`button button--${variant}`} href={whatsappLink()} target="_blank" rel="noopener noreferrer">
       <Icon name="whatsapp" />
-      {label}
+      <span className="button-label">{label}</span>
     </a>
   );
 }

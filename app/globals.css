@@ -404,6 +404,9 @@ summary::-webkit-details-marker { display: none; }
 }
 
 @media (max-width: 360px) {
+  .header-actions .button { width: 2.75rem; padding: 0; }
+  .header-actions .button svg { width: 1.2rem; height: 1.2rem; }
+  .header-actions .button-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .hero h1 { font-size: clamp(2.37rem, 12vw, 2.63rem); }
   .hero .eyebrow { font-size: .625rem; letter-spacing: .1em; }
   .hero-actions { column-gap: .65rem; }
